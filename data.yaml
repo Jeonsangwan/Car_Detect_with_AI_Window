@@ -1,0 +1,6 @@
+path: "C:/Users/wjstk/PycharmProjects/Car_Detect_with_AI/bottom_signal/dataset"
+train: images/train
+val: images/val
+
+nc: 1
+names: ["car"]
